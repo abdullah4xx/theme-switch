@@ -1,3 +1,5 @@
+**English** · [العربية](README.ar.md)
+
 # Theme Switch
 
 <p align="center">
