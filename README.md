@@ -102,3 +102,7 @@ The repository also includes `scripts/hyprlauncher`, a small dispatch helper for
 ## Error reporting
 
 Operational errors are reported with the `RICE-001` prefix to make them easy to identify in terminal output and logs.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

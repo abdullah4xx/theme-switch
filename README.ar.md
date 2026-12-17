@@ -43,3 +43,7 @@ export PATH="$HOME/.local/bin:$PATH"
 بقية الأوامر في [README الإنجليزي](README.md).
 
 </div>
+
+## الترخيص
+
+هذا المشروع تحت [رخصة MIT](LICENSE).
